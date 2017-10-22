@@ -1,0 +1,2 @@
+* https://cvlab.epfl.ch/research/body/surv
+* http://blog.dlib.net/2014/08/real-time-face-pose-estimation.html
